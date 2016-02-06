@@ -75,7 +75,7 @@ Let's run that `GET` command again to see our object in the database. Go to the 
 
 ### Editing data in ElasticSearch
 
-You may want to change the value of a key, or add an existing key to an object. To do this, we should use PUT. Take note of the "_id" element of the item you want to edit. To use `PUT`, we'll need to target a particular item inside the collection. Now, let's add a description for the greatest video game of all time. Run this query in Sense:
+You may want to change the value of a key, or add an existing key to an object. To do this, we should use `PUT`. Take note of the "_id" element of the item you want to edit. To use `PUT`, we'll need to target a particular item inside the collection. Now, let's add a description for the greatest video game of all time. Run this query in Sense:
 
 	PUT games/your-username/item-id
 	{

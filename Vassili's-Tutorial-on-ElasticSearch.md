@@ -71,11 +71,11 @@ Let's add a new (old) game to ElasticSearch. We'll need to decide what collectio
 		"condition": "mint"
 	}
 
-Let's run that GET command again to see our object in the database. Go to the History section of Sense, and retrieve the GET statement. You should see your object in the appropriate collection. Notice that ElasticSearch generated a unique ID for it, under the key "_id". This id is the best way to refer to your object from a container object, without duplicating the data.
+Let's run that `GET` command again to see our object in the database. Go to the History section of Sense, and retrieve the GET statement. You should see your object in the appropriate collection. Notice that ElasticSearch generated a unique ID for it, under the key "_id". This id is the best way to refer to your object from a container object, without duplicating the data.
 
-## Editing data in ElasticSearch
+### Editing data in ElasticSearch
 
-You may want to change the value of a key, or add an existing key to an object. To do this, we should use PUT. Take note of the "_id" element of the item you want to edit. To use PUT, we'll need to target a particular item inside the collection. Now, let's add a description for the greatest video game of all time. Run this query in Sense:
+You may want to change the value of a key, or add an existing key to an object. To do this, we should use PUT. Take note of the "_id" element of the item you want to edit. To use `PUT`, we'll need to target a particular item inside the collection. Now, let's add a description for the greatest video game of all time. Run this query in Sense:
 
 	PUT games/your-username/item-id
 	{
@@ -88,7 +88,7 @@ You may want to change the value of a key, or add an existing key to an object. 
 		"description": "The Battletoads have to defeat the evil Dark Queen on her planet and to rescue their kidnapped partners, Pimple and Princess Angelica."
 	}
 
-replacing your-username with whatever you chose earlier and item-id with the id of the object in your collection. GET the data again to see your changes.
+replacing your-username with whatever you chose earlier and item-id with the id of the object in your collection. `GET` the data again to see your changes.
 
 ### Deleting data from ElasticSearch
 

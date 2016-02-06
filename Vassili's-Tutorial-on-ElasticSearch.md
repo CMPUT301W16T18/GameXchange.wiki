@@ -111,4 +111,4 @@ If using a Unix-like terminal makes you the happiest you've ever been, you can r
 		"key": "value"
 	}'
 
-where the `<verb>` is one of the four HTTP methods in all caps and `<target>` is either the collection you want to target, like `games/your-username`, or `_search` when sending a search request.
+where the `<verb>` is one of the four HTTP methods in all caps and `<target>` is either the item or collection you want to target, like `games/your-username`, or `_search` when sending a search request.

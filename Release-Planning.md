@@ -3,13 +3,14 @@
 ## Part 4
 Functionality:
 * Basic offline functionality
+* No editing, no payment information.
 
 Activities:
 * Login/registration
 * View profile
 * Basic search and results
 * Menu to connect to activities (Probably Hamburger)
-* Add/edit games you own
+* Add games you own
 * View information about a game and to bid on it / add to watch list
 
 ## Part 5
@@ -19,3 +20,5 @@ Functionality:
 
 Activities:
 * Advanced search
+* Change game adding to allow game editing
+* Change account creating to allow account editing

@@ -22,3 +22,6 @@ Activities:
 * Advanced search
 * Change game adding to allow game editing
 * Change account creating to allow account editing
+
+## If we have time/energy
+Allow the user to take a picture of the game and upload it the database. View it in the game description.

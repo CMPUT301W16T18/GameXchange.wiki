@@ -1,1 +1,1 @@
-2016-02-09: Decided on release schedule, major UI decisions, refined user stories.
+2016-02-09: Decided on release schedule, major UI decisions, refined user stories. Decided to meet again 2016-02-12.

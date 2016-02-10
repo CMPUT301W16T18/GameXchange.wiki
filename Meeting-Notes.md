@@ -1,1 +1,1 @@
-Meeting notes go here
+2016-02-09: Decided on release schedule, major UI decisions, refined user stories.

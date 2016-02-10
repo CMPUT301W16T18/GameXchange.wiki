@@ -53,7 +53,7 @@ US 05.01.01
 As a borrower, I want to bid for an available game, with a monetary amount.
 
 US 05.02.01
-As a borrower, I want to view a list of games I have bidded on that are pending, each thing with its description, owner username, and my bid.
+As a borrower, I want to view a list of games I have bidded on that are pending, each game with its description, owner username, and my bid.
 
 US 05.03.01
 As an owner, I want to be notified of a bid.
@@ -76,7 +76,7 @@ US 06.01.01
 As a borrower, I want to view a list of games I am borrowing, each game with its description and owner username.
 
 US 06.02.01
-As an owner, I want to view a list of my games being borrowed, each thing with its description and borrower username.
+As an owner, I want to view a list of my games being borrowed, each game with its description and borrower username.
 
 ## Returning
 

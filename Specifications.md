@@ -31,7 +31,7 @@ US 03.02.01
 As a user, I want to edit the contact information in my profile.
 
 US 03.03.01
-As a user, I want to, when a name is presented for a game, retrieve and show its relevant information.
+As a user, I want to, when a username is presented, retrieve and show its relevant contact information.
 
 ## Searching
 

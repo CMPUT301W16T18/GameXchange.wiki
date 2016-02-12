@@ -1,4 +1,5 @@
-Interactive storyboard link: https://www.fluidui.com/editor/live/project/p_8i8VoNuc3hMidR0EfsOyWd14NZXPcx4p.1455310167369
+Interactive storyboard link: https://www.fluidui.com/editor/live/project/p_8i8VoNuc3hMidR0EfsOyWd14NZXPcx4p.1455310167369  
+
 Overview  
 ![](https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/Overview.jpg)
 
@@ -35,4 +36,4 @@ My Account
 Watchlist  
 <img src="https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/wishlist.png" width="200">  
 
-V1.0.1
+V1.0.3

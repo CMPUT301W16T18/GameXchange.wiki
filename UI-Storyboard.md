@@ -33,5 +33,7 @@ Edit Game
 My Account  
 <img src="https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/Account%20Information.png" width="200">  
 
+Watchlist
+<img src="https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/wishlist.png" width="200">  
 
 V1.0.1

@@ -40,7 +40,7 @@
 |Use case name | View detailed game information |
 |Participating Actors | Owner| 
 |Goal | Show game description and status|
-|Trigger|User touches game in list of there games|
+|Trigger|User touches game in list of their games|
 |Precondition|Logged on, in game library|
 |Postcondition|show games description and status|
 |Basic Flow||
@@ -59,7 +59,7 @@
 |Participating Actors | Owner| 
 |Goal | Stored game information is edited|
 |Trigger|User touches the edit game button|
-|Precondition|User is Logged in, in there library of owned games and swipes left revealing the edit button|
+|Precondition|User is Logged in, in their library of owned games and swipes left revealing the edit button|
 |Postcondition|Edited information is saved on the database|
 |Basic Flow||
 |Exceptions||
@@ -77,7 +77,7 @@
 |Participating Actors | Owner| 
 |Goal | Game is deleted from the database|
 |Trigger| User touches delete button|
-|Precondition|User is logged on, in there library and swipes right from my library on item.|
+|Precondition|User is logged on, in their library and swipes right from my library on item.|
 |Postcondition|Game is no longer in database|
 |Basic Flow||
 |Exceptions||
@@ -153,7 +153,7 @@
 |Participating Actors | User| 
 |Goal | To show the selected users information|
 |Trigger|When user name is touched|
-|Precondition|There is a username that is visible on screen|
+|Precondition|Their is a username that is visible on screen|
 |Postcondition|Show contact information for selected username|
 |Basic Flow||
 |Exceptions||

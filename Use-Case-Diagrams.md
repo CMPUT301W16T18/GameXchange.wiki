@@ -131,14 +131,14 @@
 
 | Use case U03.02.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Edit contact information |
+|Participating Actors | User| 
+|Goal | Contact information is changed|
+|Trigger|Edit profile button|
+|Precondition|On my account screen logged in|
+|Postcondition|User account is changed|
 |Basic Flow||
-|Exceptions||
+|Exceptions|Invalid contact information|
 |Qualities||
 |Constraints||
 |Includes||
@@ -149,12 +149,12 @@
 
 | Use case U03.03.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Show user information |
+|Participating Actors | User| 
+|Goal | To show the selected users information|
+|Trigger|When user name is touched|
+|Precondition|There is a username that is visible on screen|
+|Postcondition|Show contact information for selected username|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -168,16 +168,16 @@
 ##Searching
 | Use case U04.01.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Keyword game search |
+|Participating Actors | Borrower| 
+|Goal | Show list of games not borrowed matching list of keywords|
+|Trigger|Search button is touched|
+|Precondition|On search screen|
+|Postcondition|List of games is presented|
 |Basic Flow||
 |Exceptions||
 |Qualities||
-|Constraints||
+|Constraints|The games returned are not borrowed|
 |Includes||
 |Extends||
 |Related Artifacts||
@@ -186,16 +186,16 @@
 
 | Use case U04.02.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Search result format |
+|Participating Actors | Borrower| 
+|Goal | To show the description, owner name and status of the games in list|
+|Trigger|The search results were returned|
+|Precondition|A search was conducted|
+|Postcondition|All relevant information is displayed|
 |Basic Flow||
 |Exceptions||
 |Qualities||
-|Constraints||
+|Constraints|Games are not borrowed|
 |Includes||
 |Extends||
 |Related Artifacts||
@@ -204,12 +204,12 @@
 
 | Use case U04.03.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Add game to Watchlist |
+|Participating Actors | Borrower| 
+|Goal | Add game to watchlist|
+|Trigger|Push add to watchlist button|
+|Precondition|Logged in, On detailed game information page|
+|Postcondition|Game is on watchlist|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -222,12 +222,12 @@
 
 | Use case U04.04.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Game availability notification |
+|Participating Actors | Borrower| 
+|Goal | Notify borrower that game is available|
+|Trigger|Game becomes available |
+|Precondition|Game becomes available|
+|Postcondition|User was notified based on preference|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -241,16 +241,16 @@
 ##Bidding
 | Use case U05.01.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Bid for game with money |
+|Participating Actors | Borrower| 
+|Goal | Bid has been placed|
+|Trigger|User touches submit button|
+|Precondition|Logged in, Bid was entered|
+|Postcondition|Bid was placed|
 |Basic Flow||
-|Exceptions||
+|Exceptions|Invalid bid|
 |Qualities||
-|Constraints||
+|Constraints|Range of available bids|
 |Includes||
 |Extends||
 |Related Artifacts||
@@ -259,12 +259,12 @@
 
 | Use case U05.02.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
+|Use case name | View Bids |
+|Participating Actors | Borrower| 
+|Goal | View list of games bidded on that are pending|
 |Trigger||
-|Precondition||
-|Postcondition||
+|Precondition|Logged in, User is in the borrowed games screen|
+|Postcondition|Borrower can see list of bids, each with user name, description and their bid|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -277,12 +277,12 @@
 
 | Use case U05.03.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Notified of Bid |
+|Participating Actors | Owner| 
+|Goal | Notify Owner of bid|
+|Trigger|Bid is placed|
+|Precondition|Game exists to be bid on|
+|Postcondition|Owner is notified by their preferred method|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -295,12 +295,12 @@
 
 | Use case U05.04.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | View a list of my games with bids |
+|Participating Actors | Owner| 
+|Goal | View list of games with bids|
+|Trigger|In my games library|
+|Precondition|Logged in, There are games in my library|
+|Postcondition|Able to view bids on games|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -313,12 +313,12 @@
 
 | Use case U05.05.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
+|Use case name | View bid history |
+|Participating Actors | Owner| 
+|Goal | To view the bid history of a single game|
 |Trigger||
-|Precondition||
-|Postcondition||
+|Precondition|Logged in, Owner is in detailed game information|
+|Postcondition|Can view bid history|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -331,12 +331,12 @@
 
 | Use case U05.06.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Accepting Bid |
+|Participating Actors | Owner| 
+|Goal | Accept certain bid and decline all others|
+|Trigger|Accept bid button|
+|Precondition|Logged in, Game has bid|
+|Postcondition|The bid is accepted and the others are declined, item status is changed to borrowed|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -349,12 +349,12 @@
 
 | Use case U05.07.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Decline Bid |
+|Participating Actors | Owner| 
+|Goal | Decline a bid|
+|Trigger|Decline bid button|
+|Precondition|Logged in, There is a bid on a game|
+|Postcondition|The bid is declined and no longer shown|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -368,12 +368,12 @@
 ##Borrowing
 | Use case U06.01.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | View a list of games borrowed |
+|Participating Actors | Borrower| 
+|Goal | View a list of games borrowed|
+|Trigger|touch borrowed games from hamburger menu|
+|Precondition|Logged in|
+|Postcondition|Able to view games in borrowed games list|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -386,11 +386,11 @@
 
 | Use case U06.02.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
+|Use case name | View a list of games being borrowed |
+|Participating Actors | Owner| 
+|Goal | View list of games being borrowed|
+|Trigger|Hamburger menu touch My games|
+|Precondition|Logged in|
 |Postcondition||
 |Basic Flow||
 |Exceptions||
@@ -399,18 +399,18 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, will be shown categorically in my games list through filter|
 |Issues||
 
 ##Returning
 | Use case U07.01.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Set Return status |
+|Participating Actors | Owner| 
+|Goal | Change game status to available|
+|Trigger|Game returned button|
+|Precondition|Logged in, game is borrowed|
+|Postcondition|Game is available|
 |Basic Flow||
 |Exceptions||
 |Qualities||
@@ -424,16 +424,16 @@
 ##Offline Behaviour
 | Use case U08.01.01 | |
 | ----- | ----- |
-|Use case name | test |
-|Participating Actors | test| 
-|Goal | Test|
-|Trigger||
-|Precondition||
-|Postcondition||
+|Use case name | Offline Declaration of Game |
+|Participating Actors | Owner| 
+|Goal | To push game to database|
+|Trigger|Network connectivity|
+|Precondition|Logged in, not connected to network|
+|Postcondition|The game is pushed to the database|
 |Basic Flow||
 |Exceptions||
 |Qualities||
-|Constraints||
+|Constraints|User data is lost before network connectivity is established|
 |Includes||
 |Extends||
 |Related Artifacts||

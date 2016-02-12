@@ -1,7 +1,7 @@
 Interactive storyboard link: https://www.fluidui.com/editor/live/project/p_8i8VoNuc3hMidR0EfsOyWd14NZXPcx4p.1455077437103
 
 Overview  
-![](https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/Overview.png)
+![](https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/Overview.jpg)
 
 Login Screen  
 <img src="https://github.com/CMPUT301W16T18/GameXchange/blob/master/doc/Storyboard%20Photos/Login.png" width="200">   

@@ -1,4 +1,7 @@
-## Games
+Note: For all use case specifications links to the specific lines that the tests are on will be added when the test code is completed. For now, they just link to the page the test skeleton is on.  
+
+## Games  
+
 | Use case U01.01.01 | |
 | ----- | ----- |
 |Use case name | Add Game |
@@ -14,7 +17,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java) |
 |Issues||  
 
 | Use case U01.02.01 | |
@@ -32,7 +35,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
 
 | Use case U01.03.01 | |
@@ -50,7 +53,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/GameProfileViewActivityTest.java)|
 |Issues||
 
 | Use case U01.04.01 | |
@@ -68,7 +71,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/GameProfileEditActivityTest.java)|
 |Issues||
 
 | Use case U01.05.01 | |
@@ -86,7 +89,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
 
 ##Status
@@ -144,7 +147,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/UserProfileEditActivityTest.java)|
 |Issues||
 
 | Use case U03.03.01 | |
@@ -162,7 +165,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/UserProfileViewActivityTest.java)|
 |Issues||
 
 ##Searching
@@ -181,7 +184,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
 
 | Use case U04.02.01 | |
@@ -217,7 +220,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
 
 | Use case U04.04.01 | |
@@ -381,7 +384,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made|
+|Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
 
 | Use case U06.02.01 | |
@@ -399,7 +402,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes|Will be further documented as design decisions are made, will be shown categorically in my games list through filter|
+|Notes|Will be further documented as design decisions are made, will be shown categorically in my games list through filter. [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
 
 ##Returning

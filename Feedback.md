@@ -1,8 +1,8 @@
- * Part2
-# Requirements Spec
+Part2
+* Requirements Spec
 flow cases needed
 code fixing needed
-## User Interface Mockups and Storyboard
+* User Interface Mockups and Storyboard
 (User story has an interactive demo, the image was for overview)
-### Release Planning
+* Release Planning
 Detailed plans needed

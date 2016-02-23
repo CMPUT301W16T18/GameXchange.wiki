@@ -13,6 +13,8 @@ Activities:
 * Add games you own
 * View information about a game and to bid on it / add to watch list
 
+Address feedback from TA
+
 ## Part 5
 Functionality:
 * Integrating back end (ElasticSearch)
@@ -22,6 +24,8 @@ Activities:
 * Advanced search
 * Change game adding to allow game editing
 * Change account creating to allow account editing
+
+Address feedback from TA
 
 ## If we have time/energy
 Allow the user to take a picture of the game and upload it the database. View it in the game description.

@@ -11,4 +11,6 @@ Feedback addressed from Project part 2:
 -- Expanded test to create a user first, then test equality  
 - addGame() or something like that is missed from most of the tests in SearchListActivityTest.  
 -- Added addGame() lines as required.
+- Add another task for addressing feedback after each project part
+-- Added that task to release planning; need to meet with team to address deadlines
 

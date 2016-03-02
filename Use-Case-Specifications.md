@@ -443,6 +443,79 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+##Photographs
+| Use case U09.01.01 |  |
+| ----- | ----- |
+|Use case name | Attach Photograph to Game |
+|Participating Actors | Owner | 
+|Goal | Add a picture to the game object |
+|Trigger| Owner editing or creating a game |
+|Precondition| Owner is in game edit screen |
+|Postcondition| Picture is added to database and shown with item |
+|Basic Flow||
+|Exceptions||
+|Qualities||
+|Constraints| picture is less than 65536 bytes |
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|Will be further documented as design decisions are made|
+|Issues||
+
+| Use case U09.02.01 | |
+| ----- | ----- |
+|Use case name | Remove an attached photo |
+|Participating Actors | Owner | 
+|Goal | Remove an image from a game description |
+|Trigger| Owner |
+|Precondition| In edit game screen |
+|Postcondition| Image is no longer in the database associated with the game |
+|Basic Flow||
+|Exceptions||
+|Qualities||
+|Constraints| |
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|Will be further documented as design decisions are made|
+|Issues||
+
+| Use case U09.03.01 | |
+| ----- | ----- |
+|Use case name | View an attached photo |
+|Participating Actors | Owner, Borrower | 
+|Goal | View photo attached to an game |
+|Trigger| |
+|Precondition| User enters game detail screen |
+|Postcondition|Photo is shown on screen |
+|Basic Flow||
+|Exceptions||
+|Qualities||
+|Constraints| |
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|Will be further documented as design decisions are made|
+|Issues||
+
+| Use case U09.04.01 | |
+| ----- | ----- |
+|Use case name | Max Photo Size |
+|Participating Actors | System Admin | 
+|Goal | Limit photo size |
+|Trigger| Photo is being uploaded |
+|Precondition| Photo is attached |
+|Postcondition| Photo is uploaded or rejected |
+|Basic Flow||
+|Exceptions|Photo is too large|
+|Qualities||
+|Constraints| |
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|Will be further documented as design decisions are made|
+|Issues||
+
 ##Location
 | Use case U10.01.01 | |
 | ----- | ----- |

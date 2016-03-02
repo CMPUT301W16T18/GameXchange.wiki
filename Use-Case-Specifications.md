@@ -442,3 +442,40 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+##Location
+| Use case U10.01.01 | |
+| ----- | ----- |
+|Use case name | Specify Trading Location |
+|Participating Actors | Owner | 
+|Goal | Specify a geo location on a map to trade |
+|Trigger|Owner touch specify trade location button|
+|Precondition|The game biding is accepted by the owner|
+|Postcondition|Trading location will be addressed|
+|Basic Flow||
+|Exceptions||
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|Will be further documented as design decisions are made|
+|Issues||
+
+| Use case U10.01.02 | |
+| ----- | ----- |
+|Use case name | Get Trading Location |
+|Participating Actors | Borrower | 
+|Goal | Show the trading location where the owner specified to the borrower |
+|Trigger|Borrower touch show trading location|
+|Precondition|The owner has specified the trading location|
+|Postcondition|The borrower can see the trading location|
+|Basic Flow||
+|Exceptions||
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|Will be further documented as design decisions are made|
+|Issues||

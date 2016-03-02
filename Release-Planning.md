@@ -19,6 +19,8 @@ Address feedback from TA
 Functionality:
 * Integrating back end (ElasticSearch)
 * Payment stuff
+* Allow the user to take a picture of the game and upload it the database. View it in the game description.
+* Allow the user to search with a specified distance from the user
 
 Activities:
 * Advanced search
@@ -28,4 +30,3 @@ Activities:
 Address feedback from TA
 
 ## If we have time/energy
-Allow the user to take a picture of the game and upload it the database. View it in the game description.

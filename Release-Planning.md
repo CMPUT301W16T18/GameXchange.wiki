@@ -1,6 +1,6 @@
 # Release Planning
 
-## Part 4
+## Part 4: Monday, Mar 14
 Functionality:
 * Basic offline functionality
 * No editing, no payment information.
@@ -15,7 +15,7 @@ Activities:
 
 Address feedback from TA
 
-## Part 5
+## Part 5: Monday, Apr 4
 Functionality:
 * Integrating back end (ElasticSearch)
 * Payment stuff

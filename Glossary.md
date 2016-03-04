@@ -11,3 +11,4 @@ Glossary
 * Bid: Potential borrower's bid for one available game.
 * Offline: When the user does not have any Internet connectivity.
 * Search: User can look up information about any game, if the game is in the database.
+* Notification: System generate message and send to who might concern. User may adjust the way they want to receive notifications.

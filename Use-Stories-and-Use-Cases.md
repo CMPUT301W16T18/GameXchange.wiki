@@ -4,7 +4,7 @@ Note: For all use case specifications links to the specific lines that the tests
 US 01.01.01 As an owner, I want to add a game to my list, each denoted with relevant information.
 
 | Use case U01.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Add Game |
 |Participating Actors | Owner| 
 |Goal | Add a game to the library|
@@ -12,6 +12,9 @@ US 01.01.01 As an owner, I want to add a game to my list, each denoted with rele
 |Precondition|User is logged in|
 |Postcondition|New game is added|
 |Basic Flow||
+|1|Start Add game activity
+|2|User Input desired entries
+|3|User click Save to save, or Cancel to discard
 |Exceptions||
 |Qualities||
 |Constraints|Game must be unique in library|
@@ -24,14 +27,14 @@ US 01.01.01 As an owner, I want to add a game to my list, each denoted with rele
 US 01.02.01 As an owner, I want to view a list of all my games, and their descriptions and statuses.
 
 | Use case U01.02.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View list of my games |
 |Participating Actors | Owner| 
 |Goal | Show list of all games, their descriptions, and statuses|
 |Trigger|User selects my library button in hamburger menu|
 |Precondition|user is logged on|
 |Postcondition|Show list of games|
-|Basic Flow||
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -44,7 +47,7 @@ US 01.02.01 As an owner, I want to view a list of all my games, and their descri
 US 01.03.01 As an owner, I want to view one of my games, its description and status.
 
 | Use case U01.03.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View detailed game information |
 |Participating Actors | Owner| 
 |Goal | Show game description and status|
@@ -52,6 +55,8 @@ US 01.03.01 As an owner, I want to view one of my games, its description and sta
 |Precondition|Logged on, in game library|
 |Postcondition|show games description and status|
 |Basic Flow||
+|1|User clicks one game
+|2|System opens the detailed game page
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -64,7 +69,7 @@ US 01.03.01 As an owner, I want to view one of my games, its description and sta
 US 01.04.01 As an owner, I want to edit a game in my list.
 
 | Use case U01.04.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Edit game |
 |Participating Actors | Owner| 
 |Goal | Stored game information is edited|
@@ -72,6 +77,9 @@ US 01.04.01 As an owner, I want to edit a game in my list.
 |Precondition|User is Logged in, in their library of owned games and swipes left revealing the edit button|
 |Postcondition|Edited information is saved on the database|
 |Basic Flow||
+|1|System opens edit page
+|2|User edit entry
+|3|User click Save to save or Cancel to discard any change
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -85,7 +93,7 @@ US 01.05.01 As an owner, I want to delete a game from my list.
 
 
 | Use case U01.05.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Delete a game from my library |
 |Participating Actors | Owner| 
 |Goal | Game is deleted from the database|
@@ -93,6 +101,7 @@ US 01.05.01 As an owner, I want to delete a game from my list.
 |Precondition|User is logged on, in their library and swipes right from my library on item.|
 |Postcondition|Game is no longer in database|
 |Basic Flow||
+|1|Game deleted
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -107,14 +116,14 @@ US 01.05.01 As an owner, I want to delete a game from my list.
 US 02.01.01 As an owner or borrower, I want a game to have a status of one of: available, bidded, or borrowed.
 
 | Use case U02.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View Status of game |
 |Participating Actors |User| 
 |Goal | Show status of game|
-|Trigger||
+|Trigger|Any user opens the game list, or detailed game page|
 |Precondition|User is viewing a list of games, or detailed game information|
-|Postcondition||
-|Basic Flow||
+|Postcondition|The status is shown|
+|Basic Flow|None|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -130,7 +139,7 @@ US 03.01.01 As a user, I want a profile with a unique username and my contact in
 
 
 | Use case U03.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Create user profile |
 |Participating Actors | User| 
 |Goal | Unique user account is created|
@@ -138,7 +147,13 @@ US 03.01.01 As a user, I want a profile with a unique username and my contact in
 |Precondition|User is on Login page|
 |Postcondition|New user is created|
 |Basic Flow||
-|Exceptions|User account already exists|
+|1|User fills the form
+|2|User confirm or cancel
+|Exceptions||
+|3|User account already exists|
+|3.1|Back to 1
+|4|Required info missing|
+|4.1|Back to 1
 |Qualities||
 |Constraints||
 |Includes||
@@ -151,7 +166,7 @@ US 03.02.01 As a user, I want to edit the contact information in my profile.
 
 
 | Use case U03.02.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Edit contact information |
 |Participating Actors | User| 
 |Goal | Contact information is changed|
@@ -159,6 +174,9 @@ US 03.02.01 As a user, I want to edit the contact information in my profile.
 |Precondition|On my account screen logged in|
 |Postcondition|User account is changed|
 |Basic Flow||
+|1|System opens edit profile page
+|2|User change contact information
+|3|User confirm or discard changes
 |Exceptions|Invalid contact information|
 |Qualities||
 |Constraints||
@@ -172,7 +190,7 @@ US 03.03.01 As a user, I want to, when a username is presented, retrieve and sho
 
 
 | Use case U03.03.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Show user information |
 |Participating Actors | User| 
 |Goal | To show the selected users information|
@@ -180,6 +198,7 @@ US 03.03.01 As a user, I want to, when a username is presented, retrieve and sho
 |Precondition|Their is a username that is visible on screen|
 |Postcondition|Show contact information for selected username|
 |Basic Flow||
+|1|System shows the selected user's profile
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -194,7 +213,7 @@ US 04.01.01 As a borrower, I want to specify a set of keywords, and search for a
 
 
 | Use case U04.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Keyword game search |
 |Participating Actors | Borrower| 
 |Goal | Show list of games not borrowed matching list of keywords|
@@ -202,6 +221,8 @@ US 04.01.01 As a borrower, I want to specify a set of keywords, and search for a
 |Precondition|On search screen|
 |Postcondition|List of games is presented|
 |Basic Flow||
+|1|User input keywords and filters.
+|2|Search result displayed.
 |Exceptions||
 |Qualities||
 |Constraints|The games returned are not borrowed|
@@ -215,7 +236,7 @@ US 04.02.01 As a borrower, I want search results to show each game not currently
 
 
 | Use case U04.02.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Search result format |
 |Participating Actors | Borrower| 
 |Goal | To show the description, owner name and status of the games in list|
@@ -223,6 +244,8 @@ US 04.02.01 As a borrower, I want search results to show each game not currently
 |Precondition|A search was conducted|
 |Postcondition|All relevant information is displayed|
 |Basic Flow||
+|1|User selects filters.
+|2|Filtered result shown.
 |Exceptions||
 |Qualities||
 |Constraints|Games are not borrowed|
@@ -236,14 +259,15 @@ US 04.03.01 As a borrower, I want to put a game on my watch list if it is not av
 
 
 | Use case U04.03.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Add game to Watchlist |
 |Participating Actors | Borrower| 
 |Goal | Add game to watchlist|
-|Trigger|Push add to watchlist button|
+|Trigger|Click add to watchlist button|
 |Precondition|Logged in, On detailed game information page|
 |Postcondition|Game is on watchlist|
 |Basic Flow||
+|1|Game is added to watchlist|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -257,7 +281,7 @@ US 04.04.01 As a borrower, I want to be notified when a game on my watch list be
 
 
 | Use case U04.04.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Game availability notification |
 |Participating Actors | Borrower| 
 |Goal | Notify borrower that game is available|
@@ -265,6 +289,7 @@ US 04.04.01 As a borrower, I want to be notified when a game on my watch list be
 |Precondition|Game becomes available|
 |Postcondition|User was notified based on preference|
 |Basic Flow||
+|1|System pushes a notification to the borrower.
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -279,7 +304,7 @@ US 05.01.01 As a borrower, I want to bid for an available game, with a monetary 
 
 
 | Use case U05.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Bid for game with money |
 |Participating Actors | Borrower| 
 |Goal | Bid has been placed|
@@ -287,6 +312,8 @@ US 05.01.01 As a borrower, I want to bid for an available game, with a monetary 
 |Precondition|Logged in, Bid was entered|
 |Postcondition|Bid was placed|
 |Basic Flow||
+|1|Bid was put.
+|1|System sends a notification to the Owner.
 |Exceptions|Invalid bid|
 |Qualities||
 |Constraints|Range of available bids|
@@ -300,14 +327,14 @@ US 05.02.01 As a borrower, I want to view a list of games I have bidded on that 
 
 
 | Use case U05.02.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View Bids |
 |Participating Actors | Borrower| 
 |Goal | View list of games bidded on that are pending|
 |Trigger||
 |Precondition|Logged in, User is in the borrowed games screen|
 |Postcondition|Borrower can see list of bids, each with user name, description and their bid|
-|Basic Flow||
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -321,14 +348,14 @@ US 05.03.01 As an owner, I want to be notified of a bid.
 
 
 | Use case U05.03.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Notified of Bid |
 |Participating Actors | Owner| 
 |Goal | Notify Owner of bid|
 |Trigger|Bid is placed|
 |Precondition|Game exists to be bid on|
 |Postcondition|Owner is notified by their preferred method|
-|Basic Flow||
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -342,14 +369,14 @@ US 05.04.01 As an owner, I want to view a list of my games with bids.
 
 
 | Use case U05.04.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View a list of my games with bids |
 |Participating Actors | Owner| 
 |Goal | View list of games with bids|
 |Trigger|In my games library|
 |Precondition|Logged in, There are games in my library|
 |Postcondition|Able to view bids on games|
-|Basic Flow||
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -363,14 +390,14 @@ US 05.05.01 As an owner, I want to view the bids on one of my games.
 
 
 | Use case U05.05.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View bid history |
 |Participating Actors | Owner| 
 |Goal | To view the bid history of a single game|
-|Trigger||
+|Trigger|Click the game|
 |Precondition|Logged in, Owner is in detailed game information|
 |Postcondition|Can view bid history|
-|Basic Flow||
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -384,7 +411,7 @@ US 05.06.01 As an owner, I want to accept a bid on one of my games, setting its 
 
 
 | Use case U05.06.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Accepting Bid |
 |Participating Actors | Owner| 
 |Goal | Accept certain bid and decline all others|
@@ -392,6 +419,8 @@ US 05.06.01 As an owner, I want to accept a bid on one of my games, setting its 
 |Precondition|Logged in, Game has bid|
 |Postcondition|The bid is accepted and the others are declined, item status is changed to borrowed|
 |Basic Flow||
+|1|Owner click accept.
+|2|System sends a notification to the bider.
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -405,7 +434,7 @@ US 05.07.01 As an owner, I want to decline a bid on one of my games.
 
 
 | Use case U05.07.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Decline Bid |
 |Participating Actors | Owner| 
 |Goal | Decline a bid|
@@ -413,6 +442,8 @@ US 05.07.01 As an owner, I want to decline a bid on one of my games.
 |Precondition|Logged in, There is a bid on a game|
 |Postcondition|The bid is declined and no longer shown|
 |Basic Flow||
+|1|The bidding is canceled.
+|2|System sends notifications to all bidders.
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -427,14 +458,14 @@ US 06.01.01 As a borrower, I want to view a list of games I am borrowing, each g
 
 
 | Use case U06.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View a list of games borrowed |
 |Participating Actors | Borrower| 
 |Goal | View a list of games borrowed|
 |Trigger|touch borrowed games from hamburger menu|
 |Precondition|Logged in|
 |Postcondition|Able to view games in borrowed games list|
-|Basic Flow||
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -448,14 +479,14 @@ US 06.02.01 As an owner, I want to view a list of my games being borrowed, each 
 
 
 | Use case U06.02.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View a list of games being borrowed |
 |Participating Actors | Owner| 
 |Goal | View list of games being borrowed|
-|Trigger|Hamburger menu touch My games|
+|Trigger|Touch My games in Hamburger menu|
 |Precondition|Logged in|
-|Postcondition||
-|Basic Flow||
+|Postcondition|borrowed-game list is shown|
+|Basic Flow|N/A|
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -470,14 +501,17 @@ US 07.01.01 As an owner, I want to set a borrowed game to be available when it i
 
 
 | Use case U07.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Set Return status |
 |Participating Actors | Owner| 
 |Goal | Change game status to available|
-|Trigger|Game returned button|
+|Trigger|status button was clicked|
 |Precondition|Logged in, game is borrowed|
 |Postcondition|Game is available|
 |Basic Flow||
+|1|System prompts to change status.
+|2|User chooses Available.
+|3|User confirms or cancel changes.
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -492,7 +526,7 @@ US 08.01.01 As an owner, I want to define new games while offline, and push the 
 
 
 | Use case U08.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Offline Declaration of Game |
 |Participating Actors | Owner| 
 |Goal | To push game to database|
@@ -500,6 +534,9 @@ US 08.01.01 As an owner, I want to define new games while offline, and push the 
 |Precondition|Logged in, not connected to network|
 |Postcondition|The game is pushed to the database|
 |Basic Flow||
+|1|User edits game informations.
+|2|System save changes
+|3|System uploads when network is connected.
 |Exceptions||
 |Qualities||
 |Constraints|User data is lost before network connectivity is established|
@@ -514,7 +551,7 @@ US 09.01.01 As an owner, I want to optionally attach a photograph to a game of m
 
 
 | Use case U09.01.01 |  |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Attach Photograph to Game |
 |Participating Actors | Owner | 
 |Goal | Add a picture to the game object |
@@ -522,6 +559,9 @@ US 09.01.01 As an owner, I want to optionally attach a photograph to a game of m
 |Precondition| Owner is in game edit screen |
 |Postcondition| Picture is added to database and shown with item |
 |Basic Flow||
+|1|User click upload or edit image.
+|2|System prompts user to upload image.
+|3|User confirm or discard change.
 |Exceptions||
 |Qualities||
 |Constraints| picture is less than 65536 bytes |
@@ -535,14 +575,16 @@ US 09.02.01 As an owner, I want to delete any attached photograph for a game of 
 
 
 | Use case U09.02.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Remove an attached photo |
 |Participating Actors | Owner | 
 |Goal | Remove an image from a game description |
-|Trigger| Owner |
+|Trigger| Owner click delete photo |
 |Precondition| In edit game screen |
 |Postcondition| Image is no longer in the database associated with the game |
 |Basic Flow||
+|1|System asks for confirmation.|
+|2|User confirm or discard.|
 |Exceptions||
 |Qualities||
 |Constraints| |
@@ -556,14 +598,14 @@ US 09.03.01 As an owner or borrower, I want to view any attached photograph for 
 
 
 | Use case U09.03.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | View an attached photo |
-|Participating Actors | Owner, Borrower | 
+|Participating Actors | Any User | 
 |Goal | View photo attached to an game |
-|Trigger| |
+|Trigger| User enters game detail screen|
 |Precondition| User enters game detail screen |
 |Postcondition|Photo is shown on screen |
-|Basic Flow||
+|Basic Flow|None|
 |Exceptions||
 |Qualities||
 |Constraints| |
@@ -577,7 +619,7 @@ US 09.04.01 As a sys admin, I want each photograph to be under 65536 bytes in si
 
 
 | Use case U09.04.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Max Photo Size |
 |Participating Actors | System Admin | 
 |Goal | Limit photo size |
@@ -585,9 +627,12 @@ US 09.04.01 As a sys admin, I want each photograph to be under 65536 bytes in si
 |Precondition| Photo is attached |
 |Postcondition| Photo is uploaded or rejected |
 |Basic Flow||
+|1|System check image size
+|2|System upload the image if the size is acceptable, or reject.
+|3|Prompt User to re-upload image.
 |Exceptions|Photo is too large|
 |Qualities||
-|Constraints| |
+|Constraints||
 |Includes||
 |Extends||
 |Related Artifacts||
@@ -599,7 +644,7 @@ US 10.01.01 As an owner, I want to specify a geo location on a map of where to r
 
 
 | Use case U10.01.01 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Specify Trading Location |
 |Participating Actors | Owner | 
 |Goal | Specify a geo location on a map to trade |
@@ -607,6 +652,9 @@ US 10.01.01 As an owner, I want to specify a geo location on a map of where to r
 |Precondition|The game biding is accepted by the owner|
 |Postcondition|Trading location will be addressed|
 |Basic Flow||
+|1|System prompt user choose the location
+|2|User input location
+|3|User confirm or discard changes
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -620,7 +668,7 @@ US 10.02.01 As a borrower, I want to view the geo location of where to receive a
 
 
 | Use case U10.01.02 | |
-| ----- | ----- |
+| -------------: | :------------------------------------------------- | 
 |Use case name | Get Trading Location |
 |Participating Actors | Borrower | 
 |Goal | Show the trading location where the owner specified to the borrower |
@@ -628,6 +676,7 @@ US 10.02.01 As a borrower, I want to view the geo location of where to receive a
 |Precondition|The owner has specified the trading location|
 |Postcondition|The borrower can see the trading location|
 |Basic Flow||
+|1|The trading location is shown to the borrower
 |Exceptions||
 |Qualities||
 |Constraints||

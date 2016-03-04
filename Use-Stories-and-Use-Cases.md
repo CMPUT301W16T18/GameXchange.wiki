@@ -1,6 +1,7 @@
 Note: For all use case specifications links to the specific lines that the tests are on will be added when the test code is completed. For now, they just link to the page the test skeleton is on.  
 
 ## Games  
+US 01.01.01 As an owner, I want to add a game to my list, each denoted with relevant information.
 
 | Use case U01.01.01 | |
 | ----- | ----- |
@@ -20,6 +21,8 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java) |
 |Issues||  
 
+US 01.02.01 As an owner, I want to view a list of all my games, and their descriptions and statuses.
+
 | Use case U01.02.01 | |
 | ----- | ----- |
 |Use case name | View list of my games |
@@ -37,6 +40,8 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
+
+US 01.03.01 As an owner, I want to view one of my games, its description and status.
 
 | Use case U01.03.01 | |
 | ----- | ----- |
@@ -56,6 +61,8 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/GameProfileViewActivityTest.java)|
 |Issues||
 
+US 01.04.01 As an owner, I want to edit a game in my list.
+
 | Use case U01.04.01 | |
 | ----- | ----- |
 |Use case name | Edit game |
@@ -73,6 +80,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/GameProfileEditActivityTest.java)|
 |Issues||
+
+US 01.05.01 As an owner, I want to delete a game from my list.
+
 
 | Use case U01.05.01 | |
 | ----- | ----- |
@@ -94,6 +104,8 @@ Note: For all use case specifications links to the specific lines that the tests
 
 ##Status
 
+US 02.01.01 As an owner or borrower, I want a game to have a status of one of: available, bidded, or borrowed.
+
 | Use case U02.01.01 | |
 | ----- | ----- |
 |Use case name | View Status of game |
@@ -114,6 +126,9 @@ Note: For all use case specifications links to the specific lines that the tests
 
 ##User Profile
 
+US 03.01.01 As a user, I want a profile with a unique username and my contact information.
+
+
 | Use case U03.01.01 | |
 | ----- | ----- |
 |Use case name | Create user profile |
@@ -132,6 +147,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+US 03.02.01 As a user, I want to edit the contact information in my profile.
+
+
 | Use case U03.02.01 | |
 | ----- | ----- |
 |Use case name | Edit contact information |
@@ -149,6 +167,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/UserProfileEditActivityTest.java)|
 |Issues||
+
+US 03.03.01 As a user, I want to, when a username is presented, retrieve and show its relevant contact information.
+
 
 | Use case U03.03.01 | |
 | ----- | ----- |
@@ -169,6 +190,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Searching
+US 04.01.01 As a borrower, I want to specify a set of keywords, and search for all games not currently borrowed whose description contains all the keywords.
+
+
 | Use case U04.01.01 | |
 | ----- | ----- |
 |Use case name | Keyword game search |
@@ -186,6 +210,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
+
+US 04.02.01 As a borrower, I want search results to show each game not currently borrowed with its description, owner username, and status.
+
 
 | Use case U04.02.01 | |
 | ----- | ----- |
@@ -205,6 +232,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+US 04.03.01 As a borrower, I want to put a game on my watch list if it is not available to borrow.
+
+
 | Use case U04.03.01 | |
 | ----- | ----- |
 |Use case name | Add game to Watchlist |
@@ -222,6 +252,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
+
+US 04.04.01 As a borrower, I want to be notified when a game on my watch list becomes available.
+
 
 | Use case U04.04.01 | |
 | ----- | ----- |
@@ -242,6 +275,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Bidding
+US 05.01.01 As a borrower, I want to bid for an available game, with a monetary amount.
+
+
 | Use case U05.01.01 | |
 | ----- | ----- |
 |Use case name | Bid for game with money |
@@ -259,6 +295,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+US 05.02.01 As a borrower, I want to view a list of games I have bidded on that are pending, each game with its description, owner username, and my bid.
+
 
 | Use case U05.02.01 | |
 | ----- | ----- |
@@ -278,6 +317,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+US 05.03.01 As an owner, I want to be notified of a bid.
+
+
 | Use case U05.03.01 | |
 | ----- | ----- |
 |Use case name | Notified of Bid |
@@ -295,6 +337,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+US 05.04.01 As an owner, I want to view a list of my games with bids.
+
 
 | Use case U05.04.01 | |
 | ----- | ----- |
@@ -314,6 +359,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+US 05.05.01 As an owner, I want to view the bids on one of my games.
+
+
 | Use case U05.05.01 | |
 | ----- | ----- |
 |Use case name | View bid history |
@@ -332,6 +380,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+US 05.06.01 As an owner, I want to accept a bid on one of my games, setting its status to borrowed. (Any other bids are declined.)
+
+
 | Use case U05.06.01 | |
 | ----- | ----- |
 |Use case name | Accepting Bid |
@@ -349,6 +400,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+US 05.07.01 As an owner, I want to decline a bid on one of my games.
+
 
 | Use case U05.07.01 | |
 | ----- | ----- |
@@ -369,6 +423,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Borrowing
+US 06.01.01 As a borrower, I want to view a list of games I am borrowing, each game with its description and owner username.
+
+
 | Use case U06.01.01 | |
 | ----- | ----- |
 |Use case name | View a list of games borrowed |
@@ -386,6 +443,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made, [Test Location](https://github.com/CMPUT301W16T18/GameXchange/blob/master/src/GameXchange/app/src/androidTest/java/ca/ualberta/cmput301w16t18/gamexchange/SearchListActivityTest.java)|
 |Issues||
+
+US 06.02.01 As an owner, I want to view a list of my games being borrowed, each game with its description and borrower username.
+
 
 | Use case U06.02.01 | |
 | ----- | ----- |
@@ -406,6 +466,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Returning
+US 07.01.01 As an owner, I want to set a borrowed game to be available when it is returned.
+
+
 | Use case U07.01.01 | |
 | ----- | ----- |
 |Use case name | Set Return status |
@@ -425,6 +488,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Offline Behaviour
+US 08.01.01 As an owner, I want to define new games while offline, and push the additions once I get connectivity.
+
+
 | Use case U08.01.01 | |
 | ----- | ----- |
 |Use case name | Offline Declaration of Game |
@@ -444,6 +510,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Photographs
+US 09.01.01 As an owner, I want to optionally attach a photograph to a game of mine.
+
+
 | Use case U09.01.01 |  |
 | ----- | ----- |
 |Use case name | Attach Photograph to Game |
@@ -461,6 +530,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+US 09.02.01 As an owner, I want to delete any attached photograph for a game of mine.
+
 
 | Use case U09.02.01 | |
 | ----- | ----- |
@@ -480,6 +552,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
+US 09.03.01 As an owner or borrower, I want to view any attached photograph for a game.
+
+
 | Use case U09.03.01 | |
 | ----- | ----- |
 |Use case name | View an attached photo |
@@ -497,6 +572,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+US 09.04.01 As a sys admin, I want each photograph to be under 65536 bytes in size.
+
 
 | Use case U09.04.01 | |
 | ----- | ----- |
@@ -517,6 +595,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Issues||
 
 ##Location
+US 10.01.01 As an owner, I want to specify a geo location on a map of where to receive a game when I accept a bid on the thing.
+
+
 | Use case U10.01.01 | |
 | ----- | ----- |
 |Use case name | Specify Trading Location |
@@ -534,6 +615,9 @@ Note: For all use case specifications links to the specific lines that the tests
 |Related Artifacts||
 |Notes|Will be further documented as design decisions are made|
 |Issues||
+
+US 10.02.01 As a borrower, I want to view the geo location of where to receive a game I will be borrowing.
+
 
 | Use case U10.01.02 | |
 | ----- | ----- |

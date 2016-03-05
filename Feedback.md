@@ -12,7 +12,7 @@ Feedback addressed from Project part 2:
 - addGame() or something like that is missed from most of the tests in SearchListActivityTest.  
 -- Added addGame() lines as required.
 - Add another task for addressing feedback after each project part.   
--- Added that task to release planning, need to meet with team to address deadlines.
+-- Deadlines addressed.
 - Requirements Spec.   
 -- Flow cases needed.   
 -- Code fixing needed.
@@ -20,3 +20,5 @@ Feedback addressed from Project part 2:
 -- (User story has an interactive demo, the image was for overview).
 - Release Planning.   
 -- Detailed plans needed. Responsibility fell on us all for misunderstanding.
+- Use Case Flow
+--Use case flow expanded

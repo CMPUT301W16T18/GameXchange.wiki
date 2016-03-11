@@ -19,14 +19,12 @@ Address feedback from TA
 
 ## Part 5: Monday, Apr 4
 Functionality:
-* Payment stuff
-* Allow the user to search with a specified distance from the user
-* Bidding
-* Geo location for google maps
-* Cache game information when internet connectivity is lost
+* Payment stuff - Deadline: Design payment structure by March 21st 2016, Completed by March 28th 2016
+* Allow the user to see the location of the exchange - Deadline: Finish by March 21st 2016
+* Cache game information when internet connectivity is lost - Deadline: Finish by March 21st
 
 
 Activities:
-* **WOW FACTOR** - Have user rating system
+* **WOW FACTOR** - Have user rating system - Deadline: Finish by March 28th 2016
 
 Address feedback from TA

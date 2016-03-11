@@ -14,7 +14,7 @@ US 01.01.01 As an owner, I want to add a game to my list, each denoted with rele
 |Basic Flow||
 |1|Start Add game activity
 |2|User Input desired entries
-|3|User click Save to save, or Cancel to discard
+|3|User click Save, or Cancel to discard
 |Exceptions||
 |Qualities||
 |Constraints|Game must be unique in library|

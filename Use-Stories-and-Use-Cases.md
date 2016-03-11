@@ -12,7 +12,7 @@ US 01.01.01 As an owner, I want to add a game to my list, each denoted with rele
 |Precondition|User is logged in|
 |Postcondition|New game is added|
 |Basic Flow||
-|1|Start Add game activity
+|1|Touch add game button
 |2|User Input desired entries
 |3|User click Save, or Cancel to discard
 |Exceptions||
@@ -34,7 +34,10 @@ US 01.02.01 As an owner, I want to view a list of all my games, and their descri
 |Trigger|User selects my library button in hamburger menu|
 |Precondition|user is logged on|
 |Postcondition|Show list of games|
-|Basic Flow|N/A|
+|Basic Flow||
+|1| User logs in
+|2| Opens hamburger menu and touches My Games
+|3| Shows a list of your games
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -77,9 +80,9 @@ US 01.04.01 As an owner, I want to edit a game in my list.
 |Precondition|User is Logged in, in their library of owned games and swipes left revealing the edit button|
 |Postcondition|Edited information is saved on the database|
 |Basic Flow||
-|1|System opens edit page
-|2|User edit entry
-|3|User click Save to save or Cancel to discard any change
+|1| User touched Edit button within view game
+|2| User can now edit fields
+|3| User click Save or Cancel to keep or discard any change
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -101,7 +104,9 @@ US 01.05.01 As an owner, I want to delete a game from my list.
 |Precondition|User is logged on, in their library and swipes right from my library on item.|
 |Postcondition|Game is no longer in database|
 |Basic Flow||
-|1|Game deleted
+|1|User swipes left on a individual game
+|2|User is prompted to delete the game
+|3|User touches button to delete
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -123,7 +128,8 @@ US 02.01.01 As an owner or borrower, I want a game to have a status of one of: a
 |Trigger|Any user opens the game list, or detailed game page|
 |Precondition|User is viewing a list of games, or detailed game information|
 |Postcondition|The status is shown|
-|Basic Flow|None|
+|Basic Flow||
+|1| Appears whenever currently in a game list view
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -143,12 +149,14 @@ US 03.01.01 As a user, I want a profile with a unique username and my contact in
 |Use case name | Create user profile |
 |Participating Actors | User| 
 |Goal | Unique user account is created|
-|Trigger|Create account button is touched|
+|Trigger|No previous account with that Email and User touches login button|
 |Precondition|User is on Login page|
 |Postcondition|New user is created|
 |Basic Flow||
-|1|User fills the form
-|2|User confirm or cancel
+|1|User enters Email into login field
+|2|User attempts to login
+|3|If account does not exist take user to view that allows user to enter all information
+|4|User touches save or cancel button
 |Exceptions||
 |3|User account already exists|
 |3.1|Back to 1
@@ -174,9 +182,10 @@ US 03.02.01 As a user, I want to edit the contact information in my profile.
 |Precondition|On my account screen logged in|
 |Postcondition|User account is changed|
 |Basic Flow||
-|1|System opens edit profile page
-|2|User change contact information
-|3|User confirm or discard changes
+|1|User opens hamburger menu and touches My Account
+|2|System opens Edit User view 
+|3|User can change contact information
+|4|User confirm or discard changes
 |Exceptions|Invalid contact information|
 |Qualities||
 |Constraints||
@@ -198,7 +207,7 @@ US 03.03.01 As a user, I want to, when a username is presented, retrieve and sho
 |Precondition|Their is a username that is visible on screen|
 |Postcondition|Show contact information for selected username|
 |Basic Flow||
-|1|System shows the selected user's profile
+|1| NEED TO DISCUSS FLOW STILL
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -221,8 +230,7 @@ US 04.01.01 As a borrower, I want to specify a set of keywords, and search for a
 |Precondition|On search screen|
 |Postcondition|List of games is presented|
 |Basic Flow||
-|1|User input keywords and filters.
-|2|Search result displayed.
+|1| STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints|The games returned are not borrowed|
@@ -244,8 +252,7 @@ US 04.02.01 As a borrower, I want search results to show each game not currently
 |Precondition|A search was conducted|
 |Postcondition|All relevant information is displayed|
 |Basic Flow||
-|1|User selects filters.
-|2|Filtered result shown.
+|1| STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints|Games are not borrowed|
@@ -267,7 +274,10 @@ US 04.03.01 As a borrower, I want to put a game on my watch list if it is not av
 |Precondition|Logged in, On detailed game information page|
 |Postcondition|Game is on watchlist|
 |Basic Flow||
-|1|Game is added to watchlist|
+|1|Open the hamburger Menu touch Watch List
+|2|Touch add game to watch list
+|3|Add game ID
+|4|Touch save or cancel
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -289,7 +299,8 @@ US 04.04.01 As a borrower, I want to be notified when a game on my watch list be
 |Precondition|Game becomes available|
 |Postcondition|User was notified based on preference|
 |Basic Flow||
-|1|System pushes a notification to the borrower.
+|1|On log in the app checks the watchlist
+|2|If game now available notification will appear
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -312,8 +323,7 @@ US 05.01.01 As a borrower, I want to bid for an available game, with a monetary 
 |Precondition|Logged in, Bid was entered|
 |Postcondition|Bid was placed|
 |Basic Flow||
-|1|Bid was put.
-|1|System sends a notification to the Owner.
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions|Invalid bid|
 |Qualities||
 |Constraints|Range of available bids|
@@ -334,7 +344,8 @@ US 05.02.01 As a borrower, I want to view a list of games I have bidded on that 
 |Trigger||
 |Precondition|Logged in, User is in the borrowed games screen|
 |Postcondition|Borrower can see list of bids, each with user name, description and their bid|
-|Basic Flow|N/A|
+|Basic Flow||
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -355,7 +366,8 @@ US 05.03.01 As an owner, I want to be notified of a bid.
 |Trigger|Bid is placed|
 |Precondition|Game exists to be bid on|
 |Postcondition|Owner is notified by their preferred method|
-|Basic Flow|N/A|
+|Basic Flow|
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -376,7 +388,8 @@ US 05.04.01 As an owner, I want to view a list of my games with bids.
 |Trigger|In my games library|
 |Precondition|Logged in, There are games in my library|
 |Postcondition|Able to view bids on games|
-|Basic Flow|N/A|
+|Basic Flow|
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -397,7 +410,8 @@ US 05.05.01 As an owner, I want to view the bids on one of my games.
 |Trigger|Click the game|
 |Precondition|Logged in, Owner is in detailed game information|
 |Postcondition|Can view bid history|
-|Basic Flow|N/A|
+|Basic Flow|
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -419,8 +433,7 @@ US 05.06.01 As an owner, I want to accept a bid on one of my games, setting its 
 |Precondition|Logged in, Game has bid|
 |Postcondition|The bid is accepted and the others are declined, item status is changed to borrowed|
 |Basic Flow||
-|1|Owner click accept.
-|2|System sends a notification to the bider.
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -442,8 +455,7 @@ US 05.07.01 As an owner, I want to decline a bid on one of my games.
 |Precondition|Logged in, There is a bid on a game|
 |Postcondition|The bid is declined and no longer shown|
 |Basic Flow||
-|1|The bidding is canceled.
-|2|System sends notifications to all bidders.
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -465,7 +477,10 @@ US 06.01.01 As a borrower, I want to view a list of games I am borrowing, each g
 |Trigger|touch borrowed games from hamburger menu|
 |Precondition|Logged in|
 |Postcondition|Able to view games in borrowed games list|
-|Basic Flow|N/A|
+|Basic Flow||
+|1|Open the hamburger menu
+|2|Touch Borrowed Games
+|3|List will now populate
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -486,7 +501,10 @@ US 06.02.01 As an owner, I want to view a list of my games being borrowed, each 
 |Trigger|Touch My games in Hamburger menu|
 |Precondition|Logged in|
 |Postcondition|borrowed-game list is shown|
-|Basic Flow|N/A|
+|Basic Flow||
+|1|Open Hamburger Menu
+|2|Touch My Games
+|3|List will now show your games and the status
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -509,9 +527,7 @@ US 07.01.01 As an owner, I want to set a borrowed game to be available when it i
 |Precondition|Logged in, game is borrowed|
 |Postcondition|Game is available|
 |Basic Flow||
-|1|System prompts to change status.
-|2|User chooses Available.
-|3|User confirms or cancel changes.
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -534,9 +550,9 @@ US 08.01.01 As an owner, I want to define new games while offline, and push the 
 |Precondition|Logged in, not connected to network|
 |Postcondition|The game is pushed to the database|
 |Basic Flow||
-|1|User edits game informations.
-|2|System save changes
-|3|System uploads when network is connected.
+|1|User edits game information
+|2|System caches changes
+|3|System uploads to elastic search when network is connected
 |Exceptions||
 |Qualities||
 |Constraints|User data is lost before network connectivity is established|
@@ -560,7 +576,7 @@ US 09.01.01 As an owner, I want to optionally attach a photograph to a game of m
 |Postcondition| Picture is added to database and shown with item |
 |Basic Flow||
 |1|User click upload or edit image.
-|2|System prompts user to upload image.
+|2|User takes picture
 |3|User confirm or discard change.
 |Exceptions||
 |Qualities||
@@ -583,8 +599,7 @@ US 09.02.01 As an owner, I want to delete any attached photograph for a game of 
 |Precondition| In edit game screen |
 |Postcondition| Image is no longer in the database associated with the game |
 |Basic Flow||
-|1|System asks for confirmation.|
-|2|User confirm or discard.|
+|1|STILL NEED TO DISCUSS FLOW
 |Exceptions||
 |Qualities||
 |Constraints| |
@@ -605,7 +620,9 @@ US 09.03.01 As an owner or borrower, I want to view any attached photograph for 
 |Trigger| User enters game detail screen|
 |Precondition| User enters game detail screen |
 |Postcondition|Photo is shown on screen |
-|Basic Flow|None|
+|Basic Flow||
+|1|User is in view game activity
+|2|User can view image in the image view
 |Exceptions||
 |Qualities||
 |Constraints| |
@@ -629,7 +646,6 @@ US 09.04.01 As a sys admin, I want each photograph to be under 65536 bytes in si
 |Basic Flow||
 |1|System check image size
 |2|System upload the image if the size is acceptable, or reject.
-|3|Prompt User to re-upload image.
 |Exceptions|Photo is too large|
 |Qualities||
 |Constraints||
@@ -655,6 +671,7 @@ US 10.01.01 As an owner, I want to specify a geo location on a map of where to r
 |1|System prompt user choose the location
 |2|User input location
 |3|User confirm or discard changes
+|4|STILL NEED TO DISCUSS SUBJECT TO CHANGE
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -676,7 +693,7 @@ US 10.02.01 As a borrower, I want to view the geo location of where to receive a
 |Precondition|The owner has specified the trading location|
 |Postcondition|The borrower can see the trading location|
 |Basic Flow||
-|1|The trading location is shown to the borrower
+|1|The trading location is shown to the borrower in google maps 
 |Exceptions||
 |Qualities||
 |Constraints||

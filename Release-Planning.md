@@ -27,6 +27,6 @@ Functionality:
 
 
 Activities:
-* **WOW FACTOR** - Have user rating system - Deadline: Finish by March 28th 2016
+* **WOW FACTOR** - Have user rating system along with description of transaction in a list - Deadline: Finish by March 28th 2016
 
 Address feedback from TA

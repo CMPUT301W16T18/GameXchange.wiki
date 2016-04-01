@@ -12,5 +12,5 @@
 ### Refs
 
 + [Vassili's-Tutorial-on-ElasticSearch](https://github.com/CMPUT301W16T18/GameXchange/wiki/Vassili's-Tutorial-on-ElasticSearch)
-+ [Sources](https://github.com/CMPUT301W16T18/GameXchange/wiki/Information-Sources)
++ [Reuse Statements](https://github.com/CMPUT301W16T18/GameXchange/wiki/Information-Sources)
 + [Glossary](https://github.com/CMPUT301W16T18/GameXchange/wiki/Glossary)

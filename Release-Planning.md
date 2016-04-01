@@ -17,13 +17,13 @@ Address feedback from TA
 
 ## Part 5: Monday, Apr 4
 Functionality:
-* Add games you own - Deadline: March 18th
-* Search list of games - Deadline: March 18th
-* Basic search and results - Deadline: March 18th
-* Filtering games based on my games, borrowed games, search, and wish list -
-* Payment stuff - Deadline: Design payment structure by March 21st 2016, Completed by March 28th 2016
-* Allow the user to see the location of the exchange - Deadline: Finish by March 21st 2016
-* Cache game information when internet connectivity is lost - Deadline: Finish by March 21st
+* Add games you own - Vassili
+* Search list of games - Mate, Vassili
+* Basic search and results - Vassili, Mate
+* Filtering games based on my games, borrowed games, search, and wish list - Vassili
+* Payment stuff - Adam
+* Allow the user to see the location of the exchange - Adam
+* Cache game information when internet connectivity is lost - Mate
 
 
 Activities:

@@ -30,3 +30,9 @@ Activities:
 * **WOW FACTOR** - Have user rating system along with description of transaction in a list - Deadline: Finish by March 28th 2016
 
 Address feedback from TA
+
+## Part 6: 
+* Direct messaging with other users
+* Youtube Video Trailers
+* Embed in Social Media
+* Auto correct titles 

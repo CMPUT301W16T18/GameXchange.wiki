@@ -105,7 +105,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 ## Location
 
 US 10.01.01
-As an owner, I want to specify a geo location on a map of where to receive a game when I accept a bid on the thing.
+As an borrower, I want to specify a geo location on a map of where to receive a game when my bid is accepted.
 
 US 10.02.01
-As a borrower, I want to view the geo location of where to receive a game I will be borrowing.
+As a owner, I want to view the geo location of where to receive a game I will be lending.

@@ -82,7 +82,7 @@ US 01.04.01 As an owner, I want to edit a game in my list.
 |Basic Flow||
 |1| User touched Edit button within view game
 |2| User can now edit fields
-|3| User click Save or Cancel to keep or discard any change
+|3| User click Save to keep any changes
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -207,7 +207,8 @@ US 03.03.01 As a user, I want to, when a username is presented, retrieve and sho
 |Precondition|Their is a username that is visible on screen|
 |Postcondition|Show contact information for selected username|
 |Basic Flow||
-|1| NEED TO DISCUSS FLOW STILL
+|1| Within a game view
+|2| Touch button to show owner
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -230,7 +231,9 @@ US 04.01.01 As a borrower, I want to specify a set of keywords, and search for a
 |Precondition|On search screen|
 |Postcondition|List of games is presented|
 |Basic Flow||
-|1| STILL NEED TO DISCUSS FLOW
+|1| Touch Search Icon from any list screen
+|2| Enter search query "Available" + other key words
+|3| Results shown in a list
 |Exceptions||
 |Qualities||
 |Constraints|The games returned are not borrowed|
@@ -252,7 +255,9 @@ US 04.02.01 As a borrower, I want search results to show each game not currently
 |Precondition|A search was conducted|
 |Postcondition|All relevant information is displayed|
 |Basic Flow||
-|1| STILL NEED TO DISCUSS FLOW
+|1| Touch Search Icon from any list screen
+|2| Enter search query "Available"
+|3| Results shown in a list
 |Exceptions||
 |Qualities||
 |Constraints|Games are not borrowed|
@@ -274,10 +279,8 @@ US 04.03.01 As a borrower, I want to put a game on my watch list if it is not av
 |Precondition|Logged in, On detailed game information page|
 |Postcondition|Game is on watchlist|
 |Basic Flow||
-|1|Open the hamburger Menu touch Watch List
+|1|In a game view and the game is not available
 |2|Touch add game to watch list
-|3|Add game ID
-|4|Touch save or cancel
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -323,7 +326,9 @@ US 05.01.01 As a borrower, I want to bid for an available game, with a monetary 
 |Precondition|Logged in, Bid was entered|
 |Postcondition|Bid was placed|
 |Basic Flow||
-|1|STILL NEED TO DISCUSS FLOW
+|1| Touch a game you want to bid on
+|2| If the game is available then touch bid
+|3| Now allowed to place a bid
 |Exceptions|Invalid bid|
 |Qualities||
 |Constraints|Range of available bids|
@@ -345,7 +350,9 @@ US 05.02.01 As a borrower, I want to view a list of games I have bidded on that 
 |Precondition|Logged in, User is in the borrowed games screen|
 |Postcondition|Borrower can see list of bids, each with user name, description and their bid|
 |Basic Flow||
-|1|STILL NEED TO DISCUSS FLOW
+|1| Touch Hamburger Menu
+|2| Touch My Bids
+|3| Results will appear
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -367,7 +374,8 @@ US 05.03.01 As an owner, I want to be notified of a bid.
 |Precondition|Game exists to be bid on|
 |Postcondition|Owner is notified by their preferred method|
 |Basic Flow|
-|1|STILL NEED TO DISCUSS FLOW
+|1| Log into the app
+|2| Notifications (If you have any) will appear in the notifications screen
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -389,7 +397,9 @@ US 05.04.01 As an owner, I want to view a list of my games with bids.
 |Precondition|Logged in, There are games in my library|
 |Postcondition|Able to view bids on games|
 |Basic Flow|
-|1|STILL NEED TO DISCUSS FLOW
+|1| Touch hamburger menu
+|2| Touch My Games
+|3| List of games with bids is displayed
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -411,7 +421,8 @@ US 05.05.01 As an owner, I want to view the bids on one of my games.
 |Precondition|Logged in, Owner is in detailed game information|
 |Postcondition|Can view bid history|
 |Basic Flow|
-|1|STILL NEED TO DISCUSS FLOW
+|1| Touch a game that you own
+|2| Bids are displayed on the bottom of the page
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -433,7 +444,8 @@ US 05.06.01 As an owner, I want to accept a bid on one of my games, setting its 
 |Precondition|Logged in, Game has bid|
 |Postcondition|The bid is accepted and the others are declined, item status is changed to borrowed|
 |Basic Flow||
-|1|STILL NEED TO DISCUSS FLOW
+|1| Long press on a bid
+|2| Touch Accept Bid
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -455,7 +467,8 @@ US 05.07.01 As an owner, I want to decline a bid on one of my games.
 |Precondition|Logged in, There is a bid on a game|
 |Postcondition|The bid is declined and no longer shown|
 |Basic Flow||
-|1|STILL NEED TO DISCUSS FLOW
+|1| Long press on a bid
+|2| Touch Decline Bid
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -527,7 +540,8 @@ US 07.01.01 As an owner, I want to set a borrowed game to be available when it i
 |Precondition|Logged in, game is borrowed|
 |Postcondition|Game is available|
 |Basic Flow||
-|1|STILL NEED TO DISCUSS FLOW
+|1| Touch a game you own that is borrowed
+|2| Touch Set Game to Returned
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -552,7 +566,7 @@ US 08.01.01 As an owner, I want to define new games while offline, and push the 
 |Basic Flow||
 |1|User edits game information
 |2|System caches changes
-|3|System uploads to elastic search when network is connected
+|3|System uploads to elastic search upon logging in with connectivity
 |Exceptions||
 |Qualities||
 |Constraints|User data is lost before network connectivity is established|
@@ -599,7 +613,8 @@ US 09.02.01 As an owner, I want to delete any attached photograph for a game of 
 |Precondition| In edit game screen |
 |Postcondition| Image is no longer in the database associated with the game |
 |Basic Flow||
-|1|STILL NEED TO DISCUSS FLOW
+|1| Within Edit game
+|2| Touch Delete Picture
 |Exceptions||
 |Qualities||
 |Constraints| |

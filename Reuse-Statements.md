@@ -13,3 +13,4 @@ The storyboard and screenshots were created using Fluid UI at www.fluidui.com
 - Copied from http://stackandroid.com/tutorial/android-autocomplete-email-ids-using-loadermanager-on-marshmallow/
 - https://developer.android.com/training/volley/requestqueue.html
 - Modified from http://stackoverflow.com/questions/2257963/how-to-show-a-dialog-to-confirm-that-the-user-wishes-to-exit-an-android-activity
+- Heavy Use of Android Development Site

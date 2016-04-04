@@ -86,7 +86,7 @@ As an owner, I want to set a borrowed game to be available when it is returned.
 ## Offline behavior
 
 US 08.01.01
-As an owner, I want to define new games while offline, and push the additions once I get connectivity.
+As an owner, I want to define new games while offline, and push the additions once I log back in.
 
 ## Photographs
 

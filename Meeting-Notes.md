@@ -9,3 +9,5 @@
 2016-03-02: We added imageView to game screen and created app icon, added location permission, searchview takes you to view screen instead of edit, also added the logout button
 
 2016-03-04: Elastic search support has been added, camera support has also been added, tutorial screen started to guide user through first time using app
+
+2016-03-15: Spoke about roles continuing forward and divided up the project load

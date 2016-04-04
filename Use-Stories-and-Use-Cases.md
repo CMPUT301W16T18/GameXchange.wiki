@@ -656,22 +656,21 @@ US 09.04.01 As a sys admin, I want each photograph to be under 65536 bytes in si
 |Issues||
 
 ##Location
-US 10.01.01 As an owner, I want to specify a geo location on a map of where to receive a game when I accept a bid on the thing.
+US 10.01.01 As an borrower, I want to specify a geo location on a map of where to receive a game when my bid is accepted.
 
 
 | Use case U10.01.01 | |
 | -------------: | :------------------------------------------------- | 
 |Use case name | Specify Trading Location |
-|Participating Actors | Owner | 
+|Participating Actors | Borrower | 
 |Goal | Specify a geo location on a map to trade |
-|Trigger|Owner touch specify trade location button|
-|Precondition|The game biding is accepted by the owner|
+|Trigger|Borrower touch specify trade location button|
+|Precondition|The potential borrower makes a bid|
 |Postcondition|Trading location will be addressed|
 |Basic Flow||
 |1|System prompt user choose the location
-|2|User input location
-|3|User confirm or discard changes
-|4|STILL NEED TO DISCUSS SUBJECT TO CHANGE
+|2|Google place picker appears
+|3|User chooses a location
 |Exceptions||
 |Qualities||
 |Constraints||
@@ -681,19 +680,19 @@ US 10.01.01 As an owner, I want to specify a geo location on a map of where to r
 |Notes|Will be further documented as design decisions are made|
 |Issues||
 
-US 10.02.01 As a borrower, I want to view the geo location of where to receive a game I will be borrowing.
+US 10.02.01 As a owner, I want to view the geo location of where to receive a game I will be lending.
 
 
 | Use case U10.01.02 | |
 | -------------: | :------------------------------------------------- | 
 |Use case name | Get Trading Location |
-|Participating Actors | Borrower | 
-|Goal | Show the trading location where the owner specified to the borrower |
-|Trigger|Borrower touch show trading location|
-|Precondition|The owner has specified the trading location|
-|Postcondition|The borrower can see the trading location|
+|Participating Actors | Owner | 
+|Goal | Show the trading location where the owner specified to the owner |
+|Trigger|Owner touch show trading location|
+|Precondition|The borrower has specified the trading location|
+|Postcondition|The owner can see the trading location|
 |Basic Flow||
-|1|The trading location is shown to the borrower in google maps 
+|1|The trading location is shown to the borrower in google maps after touching show location
 |Exceptions||
 |Qualities||
 |Constraints||

@@ -36,3 +36,4 @@ Address feedback from TA
 * Youtube Video Trailers
 * Embed in Social Media
 * Auto correct titles 
+* Auto login option using shared preferences
